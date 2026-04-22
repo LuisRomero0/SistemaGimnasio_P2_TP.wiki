@@ -4,7 +4,7 @@ Este proyecto implementa un sistema para gestionar, usuarios, entrenadores y rut
 ## Contenido de esta documentación
 [Análisis del problema](https://github.com/LuisRomero0/SistemaGimnasio_P2_TP/wiki/1.-An%C3%A1lisis-del-problema)
 
-[Requerimientos](https://github.com/LuisRomero0/SistemaGimnasio_P2_TP/wiki/2.-Requerimientos-(Entradas-Salidas)
+[Requerimientos](https://github.com/LuisRomero0/SistemaGimnasio_P2_TP/wiki/2.-Requerimientos-(Entradas-Salidas))
 
 [Definir las herramientas](https://github.com/LuisRomero0/SistemaGimnasio_P2_TP/wiki/3.-Definir-las-herramientas)
 

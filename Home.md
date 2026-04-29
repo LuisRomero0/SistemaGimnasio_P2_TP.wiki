@@ -1,4 +1,4 @@
-Sistema de gestión de entrenamientos - Gimnasio
+Sistema de gestión de entrenamientos - Gimnasio.
 Este proyecto implementa un sistema para gestionar, usuarios, entrenadores y rutinas.
 
 ## Contenido de esta documentación
